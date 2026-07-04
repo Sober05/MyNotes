@@ -2,7 +2,13 @@
 
 Skills 是 Claude Code 的子能力模块，通过 `/skill名` 或对话触发词自动激活。
 
-> 最后更新：2026-06-10 | 共 134 个 skills
+> 最后更新：2026-07-04 | 共 135 个 skills
+
+### prompt-master 📌 新增（2026-07-04）
+- **功能**：为 30+ AI 工具自动生成优化提示词，专精 Stable Diffusion WebUI（支持权重语法、CFG、负向提示词），也支持 Midjourney / DALL-E / ComfyUI / ChatGPT / Claude 等
+- **触发**：`/prompt-master` + 描述需求，例如"写一个 SD WebUI 写实人像提示词"
+- **来源**：[github.com/nidhinjs/prompt-master](https://github.com/nidhinjs/prompt-master)
+- **安装方式**：`git clone https://github.com/nidhinjs/prompt-master.git ~/.claude/skills/prompt-master`
 
 ---
 
@@ -411,4 +417,10 @@ Skills 是 Claude Code 的子能力模块，通过 `/skill名` 或对话触发�
 - **用法：** `/loop 5m /foo`，默认间隔 10 分钟
 
 ---
-> 最后更新：2026-06-10 | 共 134 个 skills
+> 最后更新：2026-07-04 | 共 135 个 skills
+
+### prompt-master 📌 新增（2026-07-04）
+- **功能**：为 30+ AI 工具自动生成优化提示词，专精 Stable Diffusion WebUI（支持权重语法、CFG、负向提示词），也支持 Midjourney / DALL-E / ComfyUI / ChatGPT / Claude 等
+- **触发**：`/prompt-master` + 描述需求，例如"写一个 SD WebUI 写实人像提示词"
+- **来源**：[github.com/nidhinjs/prompt-master](https://github.com/nidhinjs/prompt-master)
+- **安装方式**：`git clone https://github.com/nidhinjs/prompt-master.git ~/.claude/skills/prompt-master`
